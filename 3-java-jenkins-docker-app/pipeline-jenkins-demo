@@ -46,7 +46,7 @@ pipeline {
         stage('Docker Login ') {
             steps {
                 dir('3-java-jenkins-docker-app') {
-                    sh 'docker login -u theshubhamgour -p redhat123#'
+                    sh 'docker login -u <your-username> -p <your-password>'
                 }
             }
         }
