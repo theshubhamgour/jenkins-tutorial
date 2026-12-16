@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Clone Github Repository') {
             steps {
-                git branch: 'main', changelog: false, poll: false, url: 'https://github.com/theshubhamgour/jenkins-tutorial.git'
+                git branch: 'main', changelog: false, poll: false, url: 'https://github.com/GuntojuNaveen/jenkins-tutorial.git'
                 sh 'pwd'
             }
         }        
@@ -52,9 +52,9 @@ pipeline {
         }         
     }
     post {
-        always {
+        /*always {
             cleanWs()
-        }
+        }*/
         success {
             echo 'Pipeline completed successfully!'
         }
