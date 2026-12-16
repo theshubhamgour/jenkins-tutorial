@@ -39,7 +39,7 @@ pipeline {
         stage('Docker Tag & Push') {
             steps {
                 dir('4-python-jenkins-docker-app') {
-                    withCredentials([usernamePassword(credentialsId: 'theshubhamgour',
+                    withCredentials([usernamePassword(credentialsId: 'naveen',
                                                       passwordVariable: 'DockerhubPassword',
                                                       usernameVariable: 'DockerhubUserName')]) {
                         sh '''
@@ -53,9 +53,9 @@ pipeline {
         }         
     }
     post {
-        /*always {
+        always {
             cleanWs()
-        }*/
+        }
         success {
             echo 'Pipeline completed successfully!'
         }
