@@ -24,6 +24,7 @@ pipeline {
         stage('Docker Build') {
             steps {
                 dir('4-python-jenkins-docker-app') {
+                    sh 'whoami'
                     sh 'docker build -t python-app:latest .'
                 }
             }
