@@ -44,8 +44,8 @@ pipeline {
                                                       usernameVariable: 'DockerhubUserName')]) {
                         sh '''
                             echo "$DockerhubPassword" | docker login -u "$DockerhubUserName" --password-stdin
-                            docker tag python-app:latest theshubhamgour/python-app:latest
-                            docker push theshubhamgour/python-app:latest
+                            docker tag python-app:latest nav8978/python-app:latest
+                            docker push nav8978/python-app:latest
                         '''
                     }
                 }
