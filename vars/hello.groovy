@@ -1,3 +1,3 @@
 def call(){
-  Hi this is hello world
+  echo "Hello, World!"
 }
